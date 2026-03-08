@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create vite@latest . -- --template react)",
+      "Read(//Users/emilianoroldan/Documents/Mac Docs/Synergy/**)",
+      "Bash(npm create vite@latest \"Budgets app\" -- --template react)"
+    ]
+  }
+}
